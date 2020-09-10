@@ -1,8 +1,5 @@
 # AWS-APPLICATION-CONTENTS
 
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
-
-
 The application is composed of different objects which together allow the correct functioning of the AWS LAMBA functions.
 
 * **DynamoDB:** To properly save the information of the different clients and their budgets the best option to chose was DynamoDB which is provided by Amazon Web Services. DynamoDB was choosen due to its large scalability and its absence of administration tasks. Each entity has its own table.
@@ -42,5 +39,3 @@ The application is composed of different objects which together allow the correc
 * **[CloudFormation template](https://github.com/Gabriel-Acevedo/tfm-aws/blob/master/template.yaml):** Contains the configuration of all the components mentioned, which will be created and configured in AWS.
 
 * **[SAM Configuration](https://github.com/Gabriel-Acevedo/tfm-aws/blob/master/samconfig.toml):** Uploads the CloudFormation template into AWS using the open source framework SAM (Serverless Application Model).
-
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
