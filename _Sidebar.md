@@ -10,7 +10,7 @@
 
 [Application Content](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Application-Content)
 
-[Continuous Integration & Deployment](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
+[Continuous Integration & Deployment](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---Continuous-Integration-&-Deployment)
 
 # Data Model
 
