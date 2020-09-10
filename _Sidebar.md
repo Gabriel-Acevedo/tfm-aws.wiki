@@ -4,6 +4,12 @@
 
 [WEB](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/WEB)
 
+# AWS Doc
+
+[Application Content](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Application-Content)
+
+[CI-CD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
+
 # Data Model
 
 [UML Diagram](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Data-Model)
@@ -15,10 +21,6 @@
 # Development Model
 
 [TBD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Trunk-Based-Development)
-
-# AWS CI-CD
-
-[AWS CI-CD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
 
 # Code Analysis
 
