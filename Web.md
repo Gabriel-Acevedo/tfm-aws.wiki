@@ -1,7 +1,5 @@
 # API WEB - TFM-AWS
 
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
-
 ***
 
 ## CUSTOMER
@@ -88,5 +86,3 @@ _Returns the information of the recently created Budget._
 |GET|{AWS_URL}/api/budget/{budgetid}|
 
 ***
-
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
