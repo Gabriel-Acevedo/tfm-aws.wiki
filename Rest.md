@@ -1,7 +1,5 @@
 # API REST - TFM-AWS
 
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
-
 # LAMBDA: _customerFunction_
 ## GET ALL CUSTOMERS
 
@@ -480,5 +478,3 @@ _Create a new budget and assigns it to Customer._
 	```
 
 ***
-
-### [Go to repository](https://github.com/Gabriel-Acevedo/tfm-aws)
