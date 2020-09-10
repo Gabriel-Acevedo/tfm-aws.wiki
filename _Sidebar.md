@@ -1,8 +1,8 @@
 # API Doc
 
-[REST](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/REST)
+[Rest](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/REST)
 
-[WEB](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/WEB)
+[Web](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/WEB)
 
 # AWS Doc
 
@@ -18,11 +18,11 @@
 
 # Testing
 
-[Test](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Test-E2E)
+[Test E2E](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Test-E2E)
 
 # Development Model
 
-[TBD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Trunk-Based-Development)
+[Trunk Based Development](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Trunk-Based-Development)
 
 # Code Analysis
 
