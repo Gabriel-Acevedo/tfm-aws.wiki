@@ -16,9 +16,9 @@
 
 [TBD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Trunk-Based-Development)
 
-# CI / CD
+# AWS CI / CD
 
-[CI-CD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
+[AWS-CI-CD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
 
 # Code Analysis
 
