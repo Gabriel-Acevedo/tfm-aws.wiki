@@ -6,9 +6,11 @@
 
 # AWS Doc
 
+[Requirements](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS-Requirements)
+
 [Application Content](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/Application-Content)
 
-[CI-CD](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
+[Continuous Integration & Deployment](https://github.com/Gabriel-Acevedo/tfm-aws/wiki/AWS---CI-CD)
 
 # Data Model
 
